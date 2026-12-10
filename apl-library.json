@@ -3,7 +3,7 @@
  "package": "pymbar",
  "version": "1.0.0",
  "title": "مكتبة pymbar للغة APL",
- "description": "مكتبة pymbar للغة APL. كلمات عربية للغة APL تلف حزمة pymbar.",
+ "description": "تقدير الطاقات الحرة بأسماء عربية: القياسات المتعددة والثقة.",
  "entry": "pymbar_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
